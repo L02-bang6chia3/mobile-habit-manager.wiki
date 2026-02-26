@@ -1,7 +1,7 @@
 # SmartHabit – AI-Powered Calendar Habit Planner
 
 ## Slogan
-Turn your schedule into your success system.
+Tự động hóa kỷ luật. Tối ưu hóa tương lai.
 
 ## Purpose
 SmartHabit giúp người dùng xây dựng và duy trì thói quen bằng cách tự động phân tích Calendar cá nhân và tạo kế hoạch tối ưu hóa theo mức độ bận rộn thực tế.
