@@ -1,7 +1,3 @@
-# Market Research
-
----
-
 # Market Research – Smart Habit Planning Apps with Calendar & AI Features
 
 ## 1. Reclaim – AI Habit Scheduler
