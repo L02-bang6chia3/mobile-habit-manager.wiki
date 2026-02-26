@@ -29,6 +29,7 @@ Reclaim đại diện cho sự chuyển dịch của thị trường: từ "theo
 ## 2. ChronoPlan – Personalized Daily Planner with AI
 
 **Overview**
+
 ChronoPlan là ứng dụng **lập kế hoạch định hướng bởi AI (AI-driven planner)**, giúp xây dựng ngày làm việc tối ưu dựa trên mục tiêu, mức năng lượng và nhịp sinh học của người dùng.
 
 **Core Features**
@@ -47,6 +48,7 @@ ChronoPlan là ứng dụng **lập kế hoạch định hướng bởi AI (AI-d
 * Rào cản chi phí để mở khóa các tính năng AI cao cấp.
 
 **Insight**
+
 ChronoPlan thể hiện xu hướng phát triển "Daily AI Planner", nhưng thiếu **tính năng đồng bộ lịch thực thụ (True Calendar Sync)** – điểm cốt lõi mà SmartHabit hướng tới.
 
 ---
@@ -54,6 +56,7 @@ ChronoPlan thể hiện xu hướng phát triển "Daily AI Planner", nhưng thi
 ## 3. Tiimo – Visual Planner & Habit Support
 
 **Overview**
+
 Tiimo là ứng dụng lập kế hoạch trực quan (Visual Planner), tập trung hỗ trợ người dùng **lên kế hoạch hàng ngày & thói quen**, đặc biệt hữu ích cho nhóm người dùng đa dạng thần kinh (neurodivergent) như ADHD.
 
 **Core Features**
@@ -70,6 +73,7 @@ Tiimo là ứng dụng lập kế hoạch trực quan (Visual Planner), tập tr
 * Chủ yếu tập trung vào lập kế hoạch thủ công (Planning) hơn là sắp xếp tự động (Auto-scheduling).
 
 **Insight**
+
 Tiimo là ví dụ điển hình của việc kết hợp Planner + Reminder + Chat AI, nhưng chưa đáp ứng được tiêu chí "điều phối dựa trên lịch trình" (Calendar-driven scheduling).
 
 ---
@@ -77,6 +81,7 @@ Tiimo là ví dụ điển hình của việc kết hợp Planner + Reminder + C
 ## 4. Habix – AI Daily Routine Planner
 
 **Overview**
+
 Habix là ứng dụng di động tập trung vào theo dõi thói quen và routine hàng ngày với các tính năng nhắc nhở, checklist và thống kê.
 
 **Core Features**
@@ -93,6 +98,7 @@ Habix là ứng dụng di động tập trung vào theo dõi thói quen và rout
 * Tính năng bị giới hạn ở mức checklist/tracking cơ bản.
 
 **Insight**
+
 Habix minh họa cho nhóm **Habit Trackers truyền thống**, chưa giải quyết bài toán scheduling hay AI planning như ý tưởng của SmartHabit.
 
 ---
@@ -100,6 +106,7 @@ Habix minh họa cho nhóm **Habit Trackers truyền thống**, chưa giải quy
 ## 5. Any.do – Productivity with Calendar
 
 **Overview**
+
 Any.do là nền tảng tối ưu năng suất (Productivity Platform) tích hợp quản lý tác vụ (Tasks), lịch (Calendar) và nhắc nhở (Reminders).
 
 **Core Features**
@@ -116,6 +123,7 @@ Any.do là nền tảng tối ưu năng suất (Productivity Platform) tích h�
 * Không tập trung vào việc "xây dựng thói quen" (Habit Planning) như sản phẩm mục tiêu.
 
 **Insight**
+
 Any.do là công cụ năng suất tổng quát, không phải là một "Habit Scheduler" được điều hướng bởi AI.
 
 ---
@@ -123,9 +131,11 @@ Any.do là công cụ năng suất tổng quát, không phải là một "Habit 
 ## 6. (Historical) Google Calendar Goals Feature
 
 **Overview**
+
 Google Calendar từng phát triển tính năng "Goals", cho phép tạo mục tiêu (như tập thể dục, đọc sách) và hệ thống tự động tìm thời gian trống trong lịch để đặt chúng vào.
 
 **Insight**
+
 Tính năng này (dù hiện tại đã thay đổi/ẩn đi) chứng minh rằng nhu cầu **tự động sắp xếp lịch cho thói quen/mục tiêu (Auto-scheduling)** là có thật và là hướng đi đúng đắn cho các giải pháp như SmartHabit.
 
 ---
