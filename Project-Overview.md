@@ -6,8 +6,7 @@ Smart Habit Scheduler
 
 ## 2. Project Slogan
 
-> Bạn không cần thay đổi cuộc đời trong một đêm.  
-> Chỉ cần thay đổi cách bạn sắp xếp ngày mai.
+Bạn không cần thay đổi cuộc đời trong một đêm. Chỉ cần thay đổi cách bạn sắp xếp ngày mai.
 
 ## 3. Purpose
 
