@@ -3,6 +3,7 @@
 ## 1. Reclaim – AI Habit Scheduler
 
 **Overview**
+
 Reclaim là một nền tảng lập lịch thông minh có khả năng **tự động thêm và quản lý thói quen trực tiếp vào lịch (calendar) thực tế** của người dùng, tạo sự khác biệt rõ rệt so với các ứng dụng theo dõi thói quen (habit tracker) truyền thống.
 
 **Core Features**
