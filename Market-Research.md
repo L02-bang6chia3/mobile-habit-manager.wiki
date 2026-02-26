@@ -2,270 +2,181 @@
 
 ---
 
-# 1. Market Context
+# Market Research – Smart Habit Planning Apps with Calendar & AI Features
 
-Thị trường ứng dụng xây dựng thói quen (Habit Tracking Apps) phát triển mạnh trong 5–7 năm gần đây cùng với xu hướng:
+## 1. Reclaim – AI Habit Scheduler
 
-- Self-improvement  
-- Productivity optimization  
-- Digital life management  
-- AI-powered assistants  
-
-Tuy nhiên, phần lớn các ứng dụng hiện tại tập trung vào:
-
-- Theo dõi (tracking)  
-- Nhắc nhở (reminder)  
-- Gamification  
-
-Thay vì:
-
-- Phân tích lịch cá nhân  
-- Tự động tối ưu hóa thời gian  
-- Lập kế hoạch động theo mức độ bận rộn thực tế  
-
----
-
-# 2. Competitor Analysis
-
-## 2.1 Habitica
-
-**Overview**  
-Ứng dụng gamified habit tracker biến nhiệm vụ thành trò chơi RPG.
+**Overview**
+Reclaim là một nền tảng lập lịch thông minh có khả năng **tự động thêm và quản lý thói quen trực tiếp vào lịch (calendar) thực tế** của người dùng, tạo sự khác biệt rõ rệt so với các ứng dụng theo dõi thói quen (habit tracker) truyền thống.
 
 **Core Features**
-- Habit & task tracking  
-- Gamification (level, rewards)  
-- Party/team challenges  
-- To-do & daily checklist  
+* **AI Scheduling:** Tự động xếp lịch cho thói quen vào Google/Outlook Calendar.
+* **Auto-adjustment:** Tự động điều chỉnh thời gian khi phát hiện xung đột lịch trình.
+* **Priority Rules:** Tích hợp các quy tắc ưu tiên và luật sắp xếp (scheduling rules).
+* **Analytics:** Phân tích dữ liệu chuyên sâu về thói quen và phân bổ thời gian.
 
 **Strengths**
-- Tăng động lực thông qua game mechanics  
-- Community mạnh  
-- Miễn phí cơ bản  
+* Thói quen được **đặt vào lịch một cách thông minh (Smart placement)** thay vì chỉ là thông báo nhắc nhở đơn thuần.
+* Đồng bộ 2 chiều trực tiếp với lịch thực tế (Google/Outlook).
+* Tự động dời lịch (Reschedule) linh hoạt khi người dùng bận đột xuất.
 
 **Weaknesses**
-- Không tích hợp calendar  
-- Không tự động sắp xếp thời gian  
-- Phụ thuộc vào việc user tự nhập task  
+* Không phải là ứng dụng chuyên biệt cho thói quen (Native Habit App); tập trung quá nhiều vào quản lý lịch trình tổng thể cho doanh nghiệp/cá nhân.
+* Người dùng phổ thông cần trả phí để mở khóa các tính năng nâng cao.
 
-**Insight**  
-Habitica tập trung vào động lực (motivation), không tập trung vào tối ưu hóa lịch trình.
+**Insight**
+Reclaim đại diện cho sự chuyển dịch của thị trường: từ "theo dõi thói quen đơn thuần" sang "tự động hóa lịch trình bằng AI" (AI habit + schedule automation).
 
 ---
 
-## 2.2 Fabulous
+## 2. ChronoPlan – Personalized Daily Planner with AI
 
-**Overview**  
-Ứng dụng xây dựng thói quen dựa trên khoa học hành vi.
+**Overview**
+ChronoPlan là ứng dụng **lập kế hoạch định hướng bởi AI (AI-driven planner)**, giúp xây dựng ngày làm việc tối ưu dựa trên mục tiêu, mức năng lượng và nhịp sinh học của người dùng.
 
 **Core Features**
-- Guided routines  
-- Coaching programs  
-- Reminder system  
-- Wellness journey  
+* **AI Design:** Thiết kế kế hoạch ngày dựa trên mục tiêu và năng lượng cá nhân.
+* **Smart Time-blocking:** Phân bổ khung thời gian (Time block) thông minh cho thói quen và công việc.
+* **Feedback & Analytics:** Phân tích năng suất và đưa ra phản hồi.
+* **Social Challenge:** Thử thách xã hội và tính năng trách nhiệm (accountability) với bạn bè.
 
 **Strengths**
-- UX tốt  
-- Nội dung chuyên sâu  
-- Hướng dẫn theo lộ trình  
+* Kết hợp nhuần nhuyễn giữa Habit + Tasks + Time blocks trong cùng một hệ thống.
+* Cá nhân hóa cao dựa trên kiểu hình thời gian (chronotype) và hành vi người dùng.
+* AI thiết kế lộ trình hoàn chỉnh từ: Mục tiêu → Thói quen → Nhiệm vụ cụ thể.
 
 **Weaknesses**
-- Không phân tích calendar cá nhân  
-- Thời gian cố định, thiếu linh hoạt  
-- Phí subscription khá cao  
+* Không đồng bộ trực tiếp với calendar cá nhân (như Google/Apple Calendar) để quản lý xung đột thực tế.
+* Rào cản chi phí để mở khóa các tính năng AI cao cấp.
 
-**Insight**  
-Fabulous tập trung vào coaching, chưa giải quyết bài toán tối ưu thời gian thực tế.
+**Insight**
+ChronoPlan thể hiện xu hướng phát triển "Daily AI Planner", nhưng thiếu **tính năng đồng bộ lịch thực thụ (True Calendar Sync)** – điểm cốt lõi mà SmartHabit hướng tới.
 
 ---
 
-## 2.3 TickTick
+## 3. Tiimo – Visual Planner & Habit Support
 
-**Overview**  
-Ứng dụng quản lý task có tích hợp habit tracking.
+**Overview**
+Tiimo là ứng dụng lập kế hoạch trực quan (Visual Planner), tập trung hỗ trợ người dùng **lên kế hoạch hàng ngày & thói quen**, đặc biệt hữu ích cho nhóm người dùng đa dạng thần kinh (neurodivergent) như ADHD.
 
 **Core Features**
-- Task management  
-- Calendar view  
-- Habit tracking cơ bản  
-- Pomodoro timer  
+* **Visual Planner:** Giao diện lập kế hoạch trực quan, sinh động.
+* **Structured Segments:** To-do list, nhắc nhở và các phân đoạn thời gian có cấu trúc.
+* **AI Chatbot:** Trợ lý ảo hỗ trợ lên kế hoạch.
 
 **Strengths**
-- Có calendar view  
-- UI trực quan  
-- Sync đa nền tảng  
+* Trải nghiệm người dùng (UX) trực quan, dễ tiếp cận và thân thiện.
+* Tích hợp AI Chatbot hỗ trợ việc lập kế hoạch và nhắc nhở.
 
 **Weaknesses**
-- Calendar chỉ để hiển thị, không tự động tối ưu  
-- Không có AI planning  
-- Habit không phân tích độ bận rộn  
+* Không tích hợp sâu với các nền tảng lịch (Apple/Google) để tự động chèn thói quen vào các khoảng trống.
+* Chủ yếu tập trung vào lập kế hoạch thủ công (Planning) hơn là sắp xếp tự động (Auto-scheduling).
 
-**Insight**  
-TickTick là task manager có thêm habit, không phải habit planner thông minh.
+**Insight**
+Tiimo là ví dụ điển hình của việc kết hợp Planner + Reminder + Chat AI, nhưng chưa đáp ứng được tiêu chí "điều phối dựa trên lịch trình" (Calendar-driven scheduling).
 
 ---
 
-## 2.4 Productive
+## 4. Habix – AI Daily Routine Planner
 
-**Overview**  
-Ứng dụng tập trung vào xây dựng chuỗi thói quen (habit streak).
+**Overview**
+Habix là ứng dụng di động tập trung vào theo dõi thói quen và routine hàng ngày với các tính năng nhắc nhở, checklist và thống kê.
 
 **Core Features**
-- Habit tracking  
-- Streak system  
-- Statistics  
-- Reminder  
+* Tạo và theo dõi chuỗi thói quen hàng ngày (Daily routines).
+* Checklist công việc và nhắc nhở thói quen.
+* Thống kê tiến trình theo ngày/tháng.
 
 **Strengths**
-- Thiết kế tối giản  
-- Theo dõi streak hiệu quả  
+* Giao diện đơn giản, dễ sử dụng cho người mới bắt đầu.
+* Cung cấp cái nhìn tổng quan về việc tuân thủ routine và checklist.
 
 **Weaknesses**
-- Không có calendar integration  
-- Không tự động sắp xếp  
-- Không AI  
-- Không community planning  
+* Không có AI Planner hoặc tính năng tự động sắp xếp vào lịch.
+* Tính năng bị giới hạn ở mức checklist/tracking cơ bản.
 
-**Insight**  
-Productive là habit tracker truyền thống.
+**Insight**
+Habix minh họa cho nhóm **Habit Trackers truyền thống**, chưa giải quyết bài toán scheduling hay AI planning như ý tưởng của SmartHabit.
 
 ---
 
-## 2.5 Loop Habit Tracker
+## 5. Any.do – Productivity with Calendar
 
-**Overview**  
-Ứng dụng mã nguồn mở trên Android.
+**Overview**
+Any.do là nền tảng tối ưu năng suất (Productivity Platform) tích hợp quản lý tác vụ (Tasks), lịch (Calendar) và nhắc nhở (Reminders).
 
 **Core Features**
-- Habit tracking  
-- Statistics  
-- Reminder  
+* Quản lý Task và Calendar tích hợp.
+* Assistant & AI hỗ trợ gợi ý cơ bản.
+* Nhắc nhở, danh sách và lập kế hoạch dự án.
 
 **Strengths**
-- Nhẹ  
-- Miễn phí  
-- Không quảng cáo  
+* Đồng bộ tốt giữa Calendar và Task trong cùng một ứng dụng.
+* Cá nhân hóa nhắc nhở và lập lịch ở mức cơ bản.
 
 **Weaknesses**
-- Không cloud sync nâng cao  
-- Không calendar integration  
-- Không AI  
-- Không cộng đồng  
+* Không có tính năng tự động sắp xếp lịch trình dựa trên thói quen (Auto-scheduling based on habits).
+* Không tập trung vào việc "xây dựng thói quen" (Habit Planning) như sản phẩm mục tiêu.
 
-**Insight**  
-Phù hợp người dùng cơ bản, không phù hợp người bận rộn cần tối ưu lịch.
+**Insight**
+Any.do là công cụ năng suất tổng quát, không phải là một "Habit Scheduler" được điều hướng bởi AI.
 
 ---
 
-# 3. Comparison Table
+## 6. (Historical) Google Calendar Goals Feature
 
-| Product     | Calendar Integration | AI Planning | Auto Schedule Based on Availability | Community Sharing | Personalization Level |
-|------------|----------------------|------------|--------------------------------------|-------------------|-----------------------|
-| Habitica   | No                   | No         | No                                   | Yes               | Low                   |
-| Fabulous   | No                   | Limited    | No                                   | No                | Medium                |
-| TickTick   | Basic View Only      | No         | No                                   | No                | Medium                |
-| Productive | No                   | No         | No                                   | No                | Low                   |
-| Loop       | No                   | No         | No                                   | No                | Low                   |
+**Overview**
+Google Calendar từng phát triển tính năng "Goals", cho phép tạo mục tiêu (như tập thể dục, đọc sách) và hệ thống tự động tìm thời gian trống trong lịch để đặt chúng vào.
+
+**Insight**
+Tính năng này (dù hiện tại đã thay đổi/ẩn đi) chứng minh rằng nhu cầu **tự động sắp xếp lịch cho thói quen/mục tiêu (Auto-scheduling)** là có thật và là hướng đi đúng đắn cho các giải pháp như SmartHabit.
 
 ---
 
-# 4. Key Market Gaps Identified
+# 2. Summary Comparison Table
 
-Qua phân tích, có 5 khoảng trống lớn:
-
----
-
-## Gap 1: Lack of Calendar Intelligence
-
-Không có ứng dụng nào:
-
-- Phân tích khung giờ rảnh/bận  
-- Tự động chọn slot phù hợp  
-- Điều chỉnh khi lịch thay đổi  
-
-Đa số yêu cầu người dùng tự chọn giờ cố định.
+| App | Calendar Sync | AI Planning | Auto Schedule | Habit Focus | Social/Community |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Reclaim** | Yes | Yes | Yes | Moderate | No |
+| **ChronoPlan**| No | Yes | Partial | Yes | Yes |
+| **Tiimo** | No | Yes | No | Yes | No |
+| **Habix** | No | No | No | Yes | No |
+| **Any.do** | Yes | Limited | No | Low | No |
+| **(GG Goals)**| Yes | Limited | Yes | Low | No |
 
 ---
 
-## Gap 2: No Dynamic Rescheduling
+# 3. Market Gaps & Opportunities
 
-Nếu người dùng:
+Dựa trên phân tích trên, các khoảng trống thị trường (Market Gaps) bao gồm:
 
-- Bỏ lỡ 3 ngày liên tiếp  
-- Có tuần làm việc bận đột xuất  
+### Gap 1: Full **Calendar-driven Habit Scheduling**
+Chỉ có **Reclaim** thực sự sắp xếp thói quen vào lịch – nhưng nó không phải là ứng dụng ưu tiên cho thiết bị di động (Mobile-first) và chuyên về xây dựng thói quen cá nhân.
 
-Hệ thống không tự điều chỉnh lại kế hoạch.
+### Gap 2: **AI Natural-language Planning**
+Chưa có ứng dụng nào cho phép người dùng nhập mục tiêu bằng ngôn ngữ tự nhiên (Ví dụ: *"Tôi muốn học tiếng Anh 45 phút mỗi tối"* ) và tự động tạo ra một lịch trình chi tiết hoàn chỉnh.
 
----
+### Gap 3: **Dynamic Rescheduling based on Behavior**
+Trong khi Reclaim có thể tự động dời lịch khi trùng giờ, chưa có ứng dụng nào sử dụng **xu hướng hành vi (Behavior trends)** của người dùng để điều chỉnh vị trí đặt thói quen trong tương lai (Ví dụ: Người dùng hay bỏ tập sáng -> Tự động gợi ý chuyển sang chiều).
 
-## Gap 3: Limited AI-based Natural Planning
-
-Không có app nào cho phép:
-
-> “Tôi muốn học tiếng Anh 2 tháng, mỗi ngày 45 phút, ưu tiên buổi tối”
-
-và tự động sinh kế hoạch chi tiết.
+### Gap 4: **Community Sharing & Plan Adoption**
+Các giải pháp hiện tại thiếu một hệ sinh thái tích hợp để người dùng chia sẻ và sao chép (Clone) các kế hoạch thói quen của nhau trực tiếp vào lịch cá nhân.
 
 ---
 
-## Gap 4: Community Sharing Not Integrated with Scheduling
+# 4. Strategic Insights
 
-Một số app có cộng đồng, nhưng:
+Thực trạng thị trường cho thấy:
 
-- Không cho phép sao chép kế hoạch  
-- Không tự động sync với calendar cá nhân  
+* **Reclaim** là đối thủ gần nhất về mặt chức năng (Auto-scheduling).
+* **ChronoPlan** dẫn đầu về AI-driven planning nhưng thiếu tích hợp Calendar.
+* **Tiimo & các app truyền thống** không hỗ trợ việc sắp xếp dựa trên lịch trình thực tế.
 
----
+**Lợi thế cạnh tranh (Competitive Advantage) của SmartHabit nằm ở sự kết hợp:**
 
-## Gap 5: Over-focus on Tracking Instead of Planning
+1. **True Calendar Sync + Auto Habit Placement:** Đồng bộ lịch thật & Tự động đặt thói quen.
+2. **AI Natural-language Habit Planning:** Lập kế hoạch bằng ngôn ngữ tự nhiên với AI.
+3. **Dynamic Rescheduling:** Tự động điều chỉnh lịch dựa trên xu hướng hành vi.
+4. **Community Ecosystem:** Hệ sinh thái cộng đồng để chia sẻ và áp dụng kế hoạch mẫu.
 
-Phần lớn ứng dụng tập trung vào:
-
-- Tracking completion  
-- Counting streak  
-
-Thay vì:
-
-- Giải quyết bài toán sắp xếp thời gian  
-
----
-
-# 5. Market Opportunity Positioning
-
-SmartHabit định vị tại giao điểm của:
-
-- Habit Tracking  
-- Calendar Intelligence  
-- AI-based Planning  
-- Community Plan Sharing  
-
-Khác biệt cốt lõi:
-
-> Không chỉ theo dõi thói quen — mà tự động biến thói quen thành một phần tự nhiên của lịch trình.
-
----
-
-# 6. Competitive Advantage Summary
-
-SmartHabit tạo lợi thế cạnh tranh nhờ:
-
-1. Tích hợp Google/Apple Calendar thật sự  
-2. Phân tích khung giờ rảnh bằng thuật toán  
-3. AI lập kế hoạch theo mô tả tự nhiên  
-4. Tự động reschedule khi lịch thay đổi  
-5. Cộng đồng chia sẻ kế hoạch có thể áp dụng trực tiếp  
-
----
-
-# 7. Strategic Conclusion
-
-Thị trường habit app đã bão hòa ở mức tracking cơ bản.  
-Tuy nhiên, chưa có giải pháp tối ưu hóa lịch trình cá nhân dựa trên dữ liệu calendar thực tế.
-
-SmartHabit không cạnh tranh trực tiếp bằng gamification hay streak, mà bằng:
-
-- Calendar-driven scheduling  
-- AI-assisted personalization  
-- Adaptive planning  
-
-Đây là khoảng trống rõ ràng và có tiềm năng thương mại hóa cao trong mô hình Freemium + AI Premium.
+Điều này giúp SmartHabit khác biệt hoàn toàn so với cả nhóm *Habit Trackers* và nhóm *AI Planners* đang có trên thị trường.
