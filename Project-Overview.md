@@ -42,5 +42,3 @@ Smart Habit Scheduler giải quyết bài toán trên bằng cách:
 - Người đi làm có lịch trình dày đặc  
 - Cá nhân quan tâm đến phát triển bản thân  
 - Người dùng yêu thích áp dụng công nghệ và AI để tối ưu năng suất  
-
----
