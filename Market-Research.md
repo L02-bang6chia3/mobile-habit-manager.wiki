@@ -1,6 +1,6 @@
 # 1. Market Research – Smart Habit Planning Apps with Calendar & AI Features
 
-## 1. Reclaim – AI Habit Scheduler
+## 1.1 Reclaim – AI Habit Scheduler
 
 **Overview**
 
@@ -27,7 +27,7 @@ Reclaim đại diện cho sự chuyển dịch của thị trường: từ "theo
 
 ---
 
-## 2. ChronoPlan – Personalized Daily Planner with AI
+## 1.2 ChronoPlan – Personalized Daily Planner with AI
 
 **Overview**
 
@@ -54,7 +54,7 @@ ChronoPlan thể hiện xu hướng phát triển "Daily AI Planner", nhưng thi
 
 ---
 
-## 3. Tiimo – Visual Planner & Habit Support
+## 1.3 Tiimo – Visual Planner & Habit Support
 
 **Overview**
 
@@ -79,7 +79,7 @@ Tiimo là ví dụ điển hình của việc kết hợp Planner + Reminder + C
 
 ---
 
-## 4. Habix – AI Daily Routine Planner
+## 1.4 Habix – AI Daily Routine Planner
 
 **Overview**
 
@@ -104,7 +104,7 @@ Habix minh họa cho nhóm **Habit Trackers truyền thống**, chưa giải quy
 
 ---
 
-## 5. Any.do – Productivity with Calendar
+## 1.5 Any.do – Productivity with Calendar
 
 **Overview**
 
@@ -129,7 +129,7 @@ Any.do là công cụ năng suất tổng quát, không phải là một "Habit 
 
 ---
 
-## 6. (Historical) Google Calendar Goals Feature
+## 1.6 (Historical) Google Calendar Goals Feature
 
 **Overview**
 
