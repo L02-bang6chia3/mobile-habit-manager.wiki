@@ -1,23 +1,34 @@
-# SmartHabit – AI-Powered Calendar Habit Planner
+# Smart Habit Scheduler Wiki
 
-## Slogan
-Bạn không cần thay đổi cuộc đời trong một đêm.
-Chỉ cần thay đổi cách bạn sắp xếp ngày mai.
+Chào mừng đến với tài liệu chính thức của dự án **Smart Habit Scheduler**.
 
-## Purpose
-SmartHabit giúp người dùng xây dựng và duy trì thói quen bằng cách tự động phân tích Calendar cá nhân và tạo kế hoạch tối ưu hóa theo mức độ bận rộn thực tế.
-
-## Project Goals
-- Tự động hóa quá trình lập kế hoạch thói quen
-- Tích hợp trực tiếp với Google/Apple Calendar
-- Ứng dụng AI để tạo kế hoạch cá nhân hóa
-- Xây dựng hệ sinh thái chia sẻ kế hoạch thói quen
+Smart Habit Scheduler là ứng dụng lập kế hoạch thói quen tích hợp trí tuệ nhân tạo, có khả năng phân tích lịch cá nhân thực tế của người dùng và tự động sắp xếp thói quen vào các khoảng thời gian phù hợp.
 
 ---
 
-## Navigation
-- [Project Overview](Project-Overview)
-- [Market Research](Market-Research)
-- [Business Model Canvas](Business-Model-Canvas)
-- [MVP & Impact Matrix](MVP-Features)
-- [User Flows](User-Flows)
+## Cấu trúc tài liệu
+
+- [Project Overview](./Project-Overview)
+- [Market Research](./Market-Research)
+- [Business Model Canvas](./Business-Model-Canvas)
+- [MVP và Impact–Effort Matrix](./MVP)
+- [User Flows](./User-Flows)
+
+---
+
+## Tình trạng dự án
+
+**MVP – Đang trong quá trình phát triển**
+
+---
+
+## Thông tin dự án
+
+- **Project Name:** Smart Habit Scheduler  
+- **Version:** v1.0  
+- **Last Updated:** 2026-02-26  
+- **Maintained by:** L02_bang6chia3
+
+---
+
+© 2026 Smart Habit Scheduler. All rights reserved.
