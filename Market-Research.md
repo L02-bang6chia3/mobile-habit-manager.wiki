@@ -22,6 +22,7 @@ Reclaim là một nền tảng lập lịch thông minh có khả năng **tự �
 * Người dùng phổ thông cần trả phí để mở khóa các tính năng nâng cao.
 
 **Insight**
+
 Reclaim đại diện cho sự chuyển dịch của thị trường: từ "theo dõi thói quen đơn thuần" sang "tự động hóa lịch trình bằng AI" (AI habit + schedule automation).
 
 ---
