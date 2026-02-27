@@ -76,8 +76,8 @@ Hệ thống từ đó xác định khung giờ phù hợp để lên kế hoạ
 
 ### 2.4 Smart Reminder - Nhắc nhở thông minh
 
-- Thông báo trước 5 / 10 / 30 phút (tùy chỉnh)
-- Ghi nhận trạng thái: ✅ Hoàn thành / ❌ Bỏ lỡ
+- Thông báo trước 5/10/30 phút (tùy chỉnh)
+- Ghi nhận trạng thái: Hoàn thành/Bỏ lỡ
 
 **Lý do chọn vào MVP:**
 - Không có reminder → kế hoạch không được thực thi
