@@ -34,11 +34,3 @@ Smart Habit Scheduler giải quyết bài toán trên bằng cách:
 - Ứng dụng AI để lập kế hoạch bằng ngôn ngữ tự nhiên  
 - Tự động điều chỉnh lịch (dynamic reschedule) khi có thay đổi đột xuất  
 
----
-
-## 7. Target Users
-
-- Sinh viên bận rộn cần cân bằng giữa việc học và phát triển bản thân  
-- Người đi làm có lịch trình dày đặc  
-- Cá nhân quan tâm đến phát triển bản thân  
-- Người dùng yêu thích áp dụng công nghệ và AI để tối ưu năng suất  
