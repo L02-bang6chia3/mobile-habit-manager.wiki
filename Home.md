@@ -11,7 +11,7 @@ Smart Habit Scheduler là ứng dụng lập kế hoạch thói quen tích hợp
 - [Project Overview](./Project-Overview)
 - [Market Research](./Market-Research)
 - [Business Canvas](./Business-Canvas)
-- [MVP và Impact–Effort Matrix](./MVP)
+- [MVP](./MVP)
 - [User Flows](./User-Flows)
 
 ---
