@@ -1,3 +1,3 @@
 <p align="center">
-  <img width="534" height="389" alt="Business Canvas" src="https://github.com/user-attachments/assets/e7e00023-c6df-4936-86b7-d61c17d18cbf" alt="Business Canvas">
+  <img width="622" height="424" alt="Business Canvas" src="https://github.com/user-attachments/assets/002fa3bd-fc89-4cd1-8c7d-7a203d7c0182" alt="Business Canvas">
 </p>
