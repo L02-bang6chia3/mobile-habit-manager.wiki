@@ -17,10 +17,11 @@ Smart Habit Scheduler được xây dựng nhằm hỗ trợ người dùng hìn
 ## 4. Project Goals
 
 - Tự động hóa quá trình lập kế hoạch thói quen  
-- Tích hợp sâu với Google Calendar và Apple Calendar  
+- Tích hợp sâu với Google Calendar
 - Ứng dụng trí tuệ nhân tạo để tạo kế hoạch cá nhân hóa  
 - Tự động điều chỉnh lịch thói quen khi phát sinh sự kiện đột xuất  
 - Xây dựng trải nghiệm Mobile-first tối ưu cho việc hình thành thói quen  
+- Xây dựng cộng đồng chia sẻ thói quen
 
 ---
 
@@ -29,6 +30,7 @@ Smart Habit Scheduler được xây dựng nhằm hỗ trợ người dùng hìn
 Smart Habit Scheduler giải quyết bài toán trên bằng cách:
 
 - Phân tích dữ liệu Calendar thực tế của người dùng  
+- Cung cấp lịch trình thói quen có sẵn trong thư viện, đồng thời có cộng đồng chia sẻ lịch trình thói quen
 - Tự động phát hiện các khung giờ trống phù hợp với đặc tính từng thói quen  
 - Tạo và đồng bộ thói quen dưới dạng các sự kiện linh hoạt  
 - Ứng dụng AI để lập kế hoạch bằng ngôn ngữ tự nhiên  
