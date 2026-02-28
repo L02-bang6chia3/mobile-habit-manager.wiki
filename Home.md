@@ -26,7 +26,7 @@ Smart Habit Scheduler là ứng dụng lập kế hoạch thói quen tích hợp
 
 - **Project Name:** Smart Habit Scheduler  
 - **Version:** v1.0  
-- **Last Updated:** 2026-02-26  
+- **Last Updated:** 2026-03-01  
 - **Maintained by:** L02_bang6chia3
 
 ---
