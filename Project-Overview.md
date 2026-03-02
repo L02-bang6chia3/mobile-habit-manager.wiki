@@ -1,4 +1,4 @@
-# Project Overview
+# Smart Habit Scheduler - Project Overview
 
 ## 1. Project Name
 
