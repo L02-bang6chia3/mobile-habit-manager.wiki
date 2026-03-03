@@ -29,7 +29,7 @@ Luồng này mô tả hành trình từ khi người dùng đăng nhập cho đ�
 
 ---
 
-## 5.2 User Flow – Smart Reminder
+## 5.2 User Flow – Habit Sharing
 
 Mô tả cách người dùng đóng góp nội dung, biến thói quen cá nhân thành các mẫu để cộng đồng cùng áp dụng.
 
@@ -43,7 +43,7 @@ Mô tả cách người dùng đóng góp nội dung, biến thói quen cá nhâ
 
 ---
 
-## 5.3 User Flow – Habit Sharing
+## 5.3 User Flow – Smart Reminder
 
 Luồng tương tác hàng ngày giúp người dùng duy trì kỷ luật và ghi nhận kết quả thực hiện.
 
