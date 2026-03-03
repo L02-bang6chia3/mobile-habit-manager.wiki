@@ -23,7 +23,7 @@ Reclaim là một nền tảng lập lịch thông minh có khả năng **tự �
 
 **Insight**
 
-Reclaim đại diện cho sự chuyển dịch của thị trường: từ "theo dõi thói quen đơn thuần" sang "tự động hóa lịch trình bằng AI" (AI habit + schedule automation).
+Sự thành công của Reclaim cho thấy thị trường đã sẵn sàng cho mô hình AI tự động chèn thói quen trực tiếp vào calendar thực tế thay vì chỉ theo dõi tiến độ. Tuy nhiên, khi tập trung mạnh vào quản lý lịch tổng thể và môi trường làm việc chuyên nghiệp, sản phẩm chưa tối ưu trải nghiệm chuyên sâu cho hành vi hình thành thói quen cá nhân. Điều này mở ra cơ hội cho SmartHabit phát triển một nền tảng Calendar-native Habit Planner tập trung hoàn toàn vào hành vi và tính bền vững của thói quen.
 
 ---
 
@@ -50,7 +50,7 @@ ChronoPlan là ứng dụng **lập kế hoạch định hướng bởi AI (AI-d
 
 **Insight**
 
-ChronoPlan thể hiện xu hướng phát triển "Daily AI Planner", nhưng thiếu **tính năng đồng bộ lịch thực thụ (True Calendar Sync)** – điểm cốt lõi mà SmartHabit hướng tới.
+Xu hướng “AI Daily Planner” đang chuyển trọng tâm từ việc ghi chú công việc sang thiết kế ngày làm việc dựa trên năng lượng và mục tiêu cá nhân. Tuy nhiên, khi không đồng bộ trực tiếp với lịch thực tế, kế hoạch vẫn tồn tại ở mức “đề xuất lý tưởng” thay vì “điều phối thực tế”. Đây là khoảng trống chiến lược để SmartHabit kết hợp AI cá nhân hóa với Calendar Sync và Dynamic Reschedule, biến kế hoạch thành hành động gắn với lịch sống thật của người dùng.
 
 ---
 
@@ -75,7 +75,7 @@ Tiimo là ứng dụng lập kế hoạch trực quan (Visual Planner), tập tr
 
 **Insight**
 
-Tiimo là ví dụ điển hình của việc kết hợp Planner + Reminder + Chat AI, nhưng chưa đáp ứng được tiêu chí "điều phối dựa trên lịch trình" (Calendar-driven scheduling).
+Thị trường đang chú trọng mạnh vào trải nghiệm trực quan và hỗ trợ hành vi, đặc biệt với nhóm người dùng cần cấu trúc rõ ràng như ADHD. Tuy nhiên, phần lớn các giải pháp vẫn thiên về hỗ trợ lập kế hoạch thủ công thay vì tự động điều phối dựa trên dữ liệu lịch. Điều này cho thấy cơ hội phát triển một hệ thống kết hợp UX trực quan + Auto-scheduling thông minh, nơi AI không chỉ hỗ trợ lên kế hoạch mà còn chủ động tối ưu lịch trình.
 
 ---
 
@@ -100,7 +100,7 @@ Habix là ứng dụng di động tập trung vào theo dõi thói quen và rout
 
 **Insight**
 
-Habix minh họa cho nhóm **Habit Trackers truyền thống**, chưa giải quyết bài toán scheduling hay AI planning như ý tưởng của SmartHabit.
+Nhóm Habit Tracker truyền thống vẫn tập trung vào việc theo dõi chuỗi ngày (streak) và checklist, phản ánh nhu cầu cơ bản về kiểm soát tiến độ. Tuy nhiên, các ứng dụng này chưa giải quyết bài toán cốt lõi khiến người dùng bỏ cuộc: không biết đặt thói quen vào thời điểm nào trong lịch bận rộn. Khoảng trống này tạo cơ hội cho SmartHabit chuyển từ “theo dõi kết quả” sang “thiết kế thời điểm thực hiện”, tức là từ tracking sang scheduling.
 
 ---
 
@@ -125,7 +125,7 @@ Any.do là nền tảng tối ưu năng suất (Productivity Platform) tích h�
 
 **Insight**
 
-Any.do là công cụ năng suất tổng quát, không phải là một "Habit Scheduler" được điều hướng bởi AI.
+Các nền tảng năng suất tổng quát đang tích hợp Task + Calendar trong một hệ sinh thái thống nhất, cho thấy nhu cầu quản lý công việc toàn diện. Tuy nhiên, việc thiếu cơ chế tự động sắp xếp thói quen dựa trên hành vi lặp lại khiến chúng vẫn là công cụ quản lý tác vụ, chưa phải công cụ xây dựng thói quen dài hạn. Đây là cơ hội để SmartHabit định vị rõ ràng là một AI Habit Scheduler chuyên biệt, thay vì một task manager mở rộng.
 
 ---
 
@@ -137,7 +137,7 @@ Google Calendar từng phát triển tính năng "Goals", cho phép tạo mục 
 
 **Insight**
 
-Tính năng này (dù hiện tại đã thay đổi/ẩn đi) chứng minh rằng nhu cầu **tự động sắp xếp lịch cho thói quen/mục tiêu (Auto-scheduling)** là có thật và là hướng đi đúng đắn cho các giải pháp như SmartHabit.
+Việc Google từng triển khai tính năng tự động tìm thời gian trống để chèn mục tiêu vào lịch cho thấy nhu cầu Auto-scheduling cho thói quen là có thật và đã được kiểm chứng ở quy mô lớn. Tuy nhiên, tính năng này không phát triển thành một hệ thống AI Habit Planner chuyên sâu. Điều đó cho thấy thị trường vẫn còn dư địa cho một sản phẩm tập trung hoàn toàn vào tối ưu hóa và duy trì thói quen dựa trên dữ liệu calendar thực tế.
 
 ---
 
