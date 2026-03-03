@@ -14,15 +14,15 @@ Luồng này mô tả hành trình từ khi người dùng đăng nhập cho đ�
 
 * **Giai đoạn thu thập dữ liệu & cá nhân hóa:**
   * **Kết nối Lịch:** Điểm mấu chốt để hệ thống tự động hóa lịch trình.
-  * **Nếu Có:** Hệ thống đồng bộ với lịch (Google/Outlook) để xác định khoảng thời gian trống.
-  * **Nếu Không:** Người dùng trả lời các câu hỏi về lối sống để hệ thống hiểu thói quen sinh hoạt thủ công.
+  * **Nếu có:** Hệ thống đồng bộ với lịch (Google/Outlook) để xác định khoảng thời gian trống.
+  * **Nếu không:** Người dùng trả lời các câu hỏi về lối sống để hệ thống hiểu thói quen sinh hoạt thủ công.
 
 
 * **Tạo lịch trình tự động:** Dựa trên dữ liệu lịch hoặc câu trả lời, hệ thống tự động tính toán và đề xuất một lịch trình tối ưu.
 
 
-* **Xác nhận và Hoàn tất:**
-  * **Kiểm tra & Điều chỉnh:** Người dùng xem xét lịch trình. Nếu chưa hài lòng, người dùng quay lại bước *Điều chỉnh* để thay đổi tiêu chí đầu vào.
+* **Xác nhận và hoàn tất:**
+  * **Kiểm tra & điều chỉnh:** Người dùng xem xét lịch trình. Nếu chưa hài lòng, người dùng quay lại bước *Điều chỉnh* để thay đổi tiêu chí đầu vào.
   * **Xác nhận:** Khi người dùng đồng ý, hệ thống tự động *Tạo các sự kiện trên lịch* và người dùng thực hiện *Thiết lập thời gian nhắc nhở*.
 
 
@@ -53,8 +53,8 @@ Luồng tương tác hàng ngày giúp người dùng duy trì kỷ luật và g
 
 * **Tương tác thông báo:** Hệ thống tự động gửi nhắc nhở đến thiết bị người dùng theo khung giờ đã cài đặt.
 *Kiểm tra hoàn thành:**
-  * **Nếu Có:** Hệ thống chuyển đến bước *Ghi nhận trạng thái* để đánh dấu hoàn thành nhiệm vụ.
-  * **Nếu Không:** Hệ thống sẽ hỏi người dùng có muốn "Nhắc lại sau ?".
+  * **Nếu có:** Hệ thống chuyển đến bước *Ghi nhận trạng thái* để đánh dấu hoàn thành nhiệm vụ.
+  * **Nếu không:** Hệ thống sẽ hỏi người dùng có muốn "Nhắc lại sau ?".
 
 
 * **Xử lý trì hoãn:**
