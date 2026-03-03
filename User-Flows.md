@@ -57,7 +57,7 @@ Luồng tương tác hàng ngày giúp người dùng duy trì kỷ luật và g
 ### **Các bước thực hiện chi tiết:**
 
 * **Tương tác thông báo:** Hệ thống tự động gửi nhắc nhở đến thiết bị người dùng theo khung giờ đã cài đặt.
-*Kiểm tra hoàn thành:*
+* **Kiểm tra hoàn thành:**
   * **Nếu có:** Hệ thống chuyển đến bước *Ghi nhận trạng thái* để đánh dấu hoàn thành nhiệm vụ.
   * **Nếu không:** Hệ thống sẽ hỏi người dùng có muốn *Nhắc lại sau ?*.
 
