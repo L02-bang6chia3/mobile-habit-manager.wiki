@@ -1,9 +1,10 @@
 ## 1. User Flow – Add Habit and Auto Habit Planning
 
 Luồng này mô tả hành trình từ khi người dùng đăng nhập cho đến khi hệ thống AI cá nhân hóa và thiết lập thành công lịch trình thói quen mới dựa trên dữ liệu thực tế.
-
-<img width="522" height="812" alt="user_flow-Add-habit drawio" src="https://github.com/user-attachments/assets/4c888170-7892-4a48-9c65-34b9233d05b0" />
-
+<p align="center">
+  <img width="522" height="812" alt="user_flow-Add-habit drawio" src="https://github.com/user-attachments/assets/4c888170-7892-4a48-9c65-34b9233d05b0" width="500" alt="User Flow – Add Habit and Auto Habit Planning">
+</p>
+ 
 ### **Các bước thực hiện chi tiết:**
 
 * **Tiếp cận:**
@@ -33,7 +34,9 @@ Luồng này mô tả hành trình từ khi người dùng đăng nhập cho đ�
 
 Mô tả cách người dùng đóng góp nội dung, biến thói quen cá nhân thành các mẫu để cộng đồng cùng áp dụng.
 
-<img width="353" height="593" alt="user_flow-Reminder drawio" src="https://github.com/user-attachments/assets/81aa03b3-a1e7-412f-b207-c12383cef974" />
+<p align="center">
+  <img width="317" height="403" alt="user_flow-Habit-Sharing drawio" src="https://github.com/user-attachments/assets/9ad11618-c82d-4b9f-83d1-e3b43f7a93be" width="500" alt="User Flow – Habit Sharing">
+</p>
 
 ### **Các bước thực hiện chi tiết:**
 
@@ -47,14 +50,16 @@ Mô tả cách người dùng đóng góp nội dung, biến thói quen cá nhâ
 
 Luồng tương tác hàng ngày giúp người dùng duy trì kỷ luật và ghi nhận kết quả thực hiện.
 
-<img width="317" height="403" alt="user_flow-Habit-Sharing drawio" src="https://github.com/user-attachments/assets/9ad11618-c82d-4b9f-83d1-e3b43f7a93be" />
+<p align="center">
+  <img width="353" height="593" alt="user_flow-Reminder drawio" src="https://github.com/user-attachments/assets/81aa03b3-a1e7-412f-b207-c12383cef974" width="500" alt="User Flow – Smart Reminder">
+</p>
 
 ### **Các bước thực hiện chi tiết:**
 
 * **Tương tác thông báo:** Hệ thống tự động gửi nhắc nhở đến thiết bị người dùng theo khung giờ đã cài đặt.
-*Kiểm tra hoàn thành:**
+*Kiểm tra hoàn thành:*
   * **Nếu có:** Hệ thống chuyển đến bước *Ghi nhận trạng thái* để đánh dấu hoàn thành nhiệm vụ.
-  * **Nếu không:** Hệ thống sẽ hỏi người dùng có muốn "Nhắc lại sau ?".
+  * **Nếu không:** Hệ thống sẽ hỏi người dùng có muốn *Nhắc lại sau ?*.
 
 
 * **Xử lý trì hoãn:**
