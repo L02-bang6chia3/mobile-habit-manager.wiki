@@ -1,4 +1,4 @@
-# ORBIT – MVP (Minimum Viable Product)
+# ORBIT – MVP
 
 > MVP của ORBIT – Intelligent Habit Ecosystem tập trung vào một mục tiêu cốt lõi:
 Giúp người dùng đưa thói quen vào “quỹ đạo” cuộc sống một cách tự động. Thay vì yêu cầu người dùng tự quản lý lịch trình thủ công, ORBIT sử dụng AI Gravity Engine để tìm khoảng trống trong lịch cá nhân và căn chỉnh các Habit Planets (thói quen) vào quỹ đạo lịch trình cá nhân một cách phù hợp. Đây là giải pháp cốt lõi giúp người dùng bận rộn duy trì kỷ luật mà không tốn công sức quản trị lịch trình thủ công.
