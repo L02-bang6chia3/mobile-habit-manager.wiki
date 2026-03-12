@@ -1,18 +1,28 @@
-# Smart Habit Scheduler - Project Overview
+# ORBIT – Project Overview
 
 ## 1. Project Name
 
-Smart Habit Scheduler
+ORBIT – Intelligent Habit Ecosystem
 
 ## 2. Project Slogan
 
-Bạn không cần thay đổi cuộc đời trong một đêm. Chỉ cần thay đổi cách bạn sắp xếp ngày mai.
+Find your center. Keep your habits in orbit.
+
+(Tìm lại trung tâm – giữ thói quen trong quỹ đạo.)
 
 ## 3. Purpose
 
-Smart Habit Scheduler được xây dựng nhằm hỗ trợ người dùng hình thành và duy trì thói quen một cách bền vững thông qua việc phân tích dữ liệu lịch cá nhân thực tế và tự động đề xuất các lịch trình thói  và khung giờ phù hợp với mức độ bận rộn của từng cá nhân.
+ORBIT được xây dựng nhằm giúp người dùng hình thành và duy trì thói quen một cách bền vững trong cuộc sống hiện đại bận rộn.
 
-Ứng dụng hướng tới việc giải quyết bài toán duy trì thói quen trong bối cảnh lịch trình hiện đại thường xuyên thay đổi và thiếu tính ổn định.
+Thay vì yêu cầu người dùng tự sắp xếp thói quen vào một lịch trình cứng nhắc, ORBIT sử dụng AI Gravity Engine để phân tích lịch cá nhân thực tế và căn chỉnh các thói quen vào những khoảng thời gian phù hợp.
+
+Trong hệ sinh thái ORBIT:
+
+- Người dùng là trung tâm của hệ thống (The Core)
+- Thói quen được xem như các Habit Planets
+- AI đóng vai trò như lực hấp dẫn (Gravity) giữ các thói quen vận hành ổn định trong lịch trình thay đổi
+
+Cách tiếp cận này giúp lịch trình trở nên linh hoạt và thích ứng với cuộc sống, thay vì buộc người dùng phải tuân theo một kế hoạch cố định.
 
 ## 4. Project Goals
 
