@@ -1,14 +1,19 @@
-# Smart Habit Scheduler - MVP
+# ORBIT – MVP (Minimum Viable Product)
 
-> Hướng tới mục tiêu tối giản hóa thao tác người dùng, MVP của Smart Habit Scheduler cho phép lựa chọn và tự động đồng bộ thói quen vào lịch cá nhân dựa trên AI. Đây là giải pháp cốt lõi giúp người dùng bận rộn duy trì kỷ luật mà không tốn công sức quản trị lịch trình thủ công.
+> MVP của ORBIT – Intelligent Habit Ecosystem tập trung vào một mục tiêu cốt lõi:
+giúp người dùng đưa thói quen vào “quỹ đạo” cuộc sống một cách tự động.
 ---
+
+Thay vì yêu cầu người dùng tự quản lý lịch trình thủ công, ORBIT sử dụng AI Gravity Engine để tìm khoảng trống trong lịch cá nhân và căn chỉnh các Habit Planets (thói quen) vào quỹ đạo lịch trình cá nhân một cách phù hợp. Đây là giải pháp cốt lõi giúp người dùng bận rộn duy trì kỷ luật mà không tốn công sức quản trị lịch trình thủ công.
+
+MVP hướng tới việc giảm tối đa thao tác của người dùng, đồng thời kiểm chứng giá trị cốt lõi của sản phẩm.
 
 ## 1. Vấn đề cốt lõi cần giải quyết
 
 Người dùng muốn xây dựng thói quen nhưng **không biết sắp xếp vào lịch trình bận rộn như thế nào**.
 
 MVP tập trung vào:
-- Cho phép người dùng lựa chọn thói quen mới
+- Cho phép người dùng lựa chọn thói quen mới 
 - Tự động hóa việc chèn thói quen vào lịch cá nhân
 - Giảm tối đa thao tác thủ công
 
@@ -16,7 +21,7 @@ MVP tập trung vào:
 
 ## 2. Danh sách tính năng MVP
 
-### 2.1 Habit Selection - Lựa chọn thói quen
+### 2.1 Habit Planet Selection – Lựa chọn thói quen
 
 Người dùng có thể chọn từ danh sách thói quen mẫu (Habit Library) và xem thông tin chi tiết gồm thời lượng, tần suất, và mức độ ưu tiên.
 
@@ -26,11 +31,11 @@ Người dùng có thể chọn từ danh sách thói quen mẫu (Habit Library)
 
 ---
 
-### 2.2 Habit Library - Thư viện thói quen
+### 2.2 Habit Library – Thư viện Habit Planets
 
-Cung cấp sẵn các kế hoạch thói quen phổ biến, mỗi kế hoạch kèm theo thời lượng đề xuất, tần suất, và mức độ ưu tiên.
+ORBIT cung cấp sẵn các kế hoạch thói quen phổ biến, mỗi kế hoạch kèm theo thời lượng đề xuất, tần suất, và mức độ ưu tiên.
 
-| Thói quen | Ví dụ nội dung |
+| Habit Planet | Ví dụ nội dung |
 |---|---|
 | Học tiếng Anh | 20-30 phút/ngày |
 | Tập thể dục | 30-45 phút, 3-5 lần/tuần |
@@ -44,9 +49,9 @@ Cung cấp sẵn các kế hoạch thói quen phổ biến, mỗi kế hoạch k
 
 ---
 
-### 2.3 Auto Habit Planning - Lập kế hoạch tự động
+### 2.3 Orbit Alignment – Lập kế hoạch quỹ đạo tự động
 
-Ứng dụng tự động xác định khung giờ phù hợp và đồng bộ vào lịch cá nhân.
+Gravity Engine sẽ tự động tìm khoảng trống trong lịch và đặt Habit Planets vào vị trí phù hợp.
 
 **Luồng chính - Có Google Calendar:**
 
@@ -60,13 +65,13 @@ Kết nối Google Calendar
 
 **Luồng thay thế - Không có Google Calendar:**
 ```
-Người dùng thực hiện quiz/trả lời câu hỏi về:
+Người dùng thực hiện Orbit Setup Quiz/trả lời câu hỏi về:
 - Lịch sinh hoạt hàng ngày
 - Thời gian rảnh thường có
 - Mức năng lượng theo khung giờ
 - Sở thích cá nhân
 ```
-Hệ thống từ đó xác định khung giờ phù hợp để lên kế hoạch.
+Hệ thống từ đó tính toán quỹ đạo phù hợp cho từng Habit Planet.
 
 **Lý do chọn vào MVP:**
 - Đây là **giá trị cốt lõi** khác biệt so với habit tracker truyền thống
@@ -74,8 +79,11 @@ Hệ thống từ đó xác định khung giờ phù hợp để lên kế hoạ
 
 ---
 
-### 2.4 Smart Reminder - Nhắc nhở thông minh
+### 2.4 Signal Reminder – Tín hiệu nhắc nhở
 
+ORBIT gửi Signals để nhắc người dùng khi một Habit Planet chuẩn bị đi qua quỹ đạo thực hiện.
+
+Tính năng bao gồm:
 - Thông báo trước 5/10/30 phút (tùy chỉnh)
 - Ghi nhận trạng thái: Hoàn thành/Bỏ lỡ
 
@@ -86,9 +94,9 @@ Hệ thống từ đó xác định khung giờ phù hợp để lên kế hoạ
 
 ---
 
-### 2.5 Habit Sharing - Chia sẻ kế hoạch
+### 2.5 Orbit Sharing – Chia sẻ quỹ đạo
 
-Người dùng có thể công khai kế hoạch của mình, chia sẻ cho người khác, và người khác có thể sao chép kế hoạch đó vào Calendar cá nhân.
+Người dùng có thể công khai kế hoạch thói quen của mình, chia sẻ cho người khác, và người khác có thể sao chép kế hoạch đó vào Calendar cá nhân.
 
 **Lý do chọn vào MVP:**
 - Tạo yếu tố cộng đồng, tăng khả năng giữ chân người dùng
@@ -100,16 +108,16 @@ Người dùng có thể công khai kế hoạch của mình, chia sẻ cho ngư
 
 <img width="959" height="910" alt="Impact-Effort-Matrix drawio" src="https://github.com/user-attachments/assets/f2172b46-ad73-4890-852e-e850d99d4e89" />
 
-###  Quick Wins - Habit Selection + Habit Library
+###  Quick Wins - Habit Planet Selection + Habit Library
 Dễ triển khai (database + UI), tạo giá trị ngay lập tức, và là nền tảng cho các tính năng nâng cao sau. **Ưu tiên triển khai đầu tiên.**
 
-###  Strategic Core - Auto Habit Planning
+###  Strategic Core - Orbit Alignment
 Điểm khác biệt lớn nhất của sản phẩm. Nếu bỏ tính năng này, ứng dụng chỉ là habit tracker thông thường. Đây là **cốt lõi của MVP**. Tính năng này có giá trị cao, nhưng đòi hỏi effect cũng cao vì triển khai phức tạp.
 
-###  Must Have - Smart Reminder
+###  Must Have - Signal Reminder
 Gắn trực tiếp với retention và behavioral loop. **Bắt buộc phải có trong phiên bản đầu.**. Dễ triển khai
 
-###  Growth Feature - Habit Sharing
+###  Growth Feature - Orbit Sharing
 Không cần thiết trong giá trị cốt lõi của sản phẩm, nhưng giúp tăng khả năng lan truyền. **Triển khai nếu nguồn lực cho phép.**
 
 ---
@@ -117,11 +125,11 @@ Không cần thiết trong giá trị cốt lõi của sản phẩm, nhưng giú
 ## 4. Thứ tự triển khai đề xuất
 
 ```
-1. Habit Selection
-2. Habit Library
-3. Auto Habit Planning
-4. Smart Reminder
-5. Habit Sharing
+1. Habit Planet Selection 
+2. Habit Library 
+3. Orbit Alignment (Gravity Engine) 
+4. Signal Reminder 
+5. Orbit Sharing
 ```
 
 ---
