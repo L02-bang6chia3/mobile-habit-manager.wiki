@@ -1,4 +1,4 @@
-# 1. Market Research – Smart Habit Planning Apps with Calendar & AI Features
+# 1. Market Research – Habit Ecosystem & AI Scheduling Platforms
 
 ## 1.1 Reclaim – AI Habit Scheduler
 
@@ -23,7 +23,7 @@ Reclaim là một nền tảng lập lịch thông minh có khả năng **tự �
 
 **Insight**
 
-Sự thành công của Reclaim cho thấy thị trường đã sẵn sàng cho mô hình AI tự động chèn thói quen trực tiếp vào calendar thực tế thay vì chỉ theo dõi tiến độ. Tuy nhiên, khi tập trung mạnh vào quản lý lịch tổng thể và môi trường làm việc chuyên nghiệp, sản phẩm chưa tối ưu trải nghiệm chuyên sâu cho hành vi hình thành thói quen cá nhân. Điều này mở ra cơ hội cho SmartHabit phát triển một nền tảng Calendar-native Habit Planner tập trung hoàn toàn vào hành vi và tính bền vững của thói quen.
+Sự thành công của Reclaim cho thấy thị trường đã sẵn sàng cho mô hình AI tự động chèn thói quen trực tiếp vào calendar thực tế thay vì chỉ theo dõi tiến độ. Tuy nhiên, khi tập trung mạnh vào quản lý lịch tổng thể và môi trường làm việc chuyên nghiệp, sản phẩm chưa tối ưu trải nghiệm chuyên sâu cho hành vi hình thành thói quen cá nhân. Điều này mở ra cơ hội cho ORBIT phát triển một nền tảng nơi AI đóng vai trò như “Gravity Engine”, giữ các thói quen của người dùng luôn duy trì quỹ đạo ổn định trong lịch trình thay đổi liên tục.
 
 ---
 
@@ -50,7 +50,7 @@ ChronoPlan là ứng dụng **lập kế hoạch định hướng bởi AI (AI-d
 
 **Insight**
 
-Xu hướng “AI Daily Planner” đang chuyển trọng tâm từ việc ghi chú công việc sang thiết kế ngày làm việc dựa trên năng lượng và mục tiêu cá nhân. Tuy nhiên, khi không đồng bộ trực tiếp với lịch thực tế, kế hoạch vẫn tồn tại ở mức “đề xuất lý tưởng” thay vì “điều phối thực tế”. Đây là khoảng trống chiến lược để SmartHabit kết hợp AI cá nhân hóa với Calendar Sync và Dynamic Reschedule, biến kế hoạch thành hành động gắn với lịch sống thật của người dùng.
+Xu hướng “AI Daily Planner” đang chuyển trọng tâm từ việc ghi chú công việc sang thiết kế ngày làm việc dựa trên năng lượng và mục tiêu cá nhân. Tuy nhiên, khi không đồng bộ trực tiếp với lịch thực tế, kế hoạch vẫn tồn tại ở mức “đề xuất lý tưởng” thay vì “điều phối thực tế”. Đây là khoảng trống chiến lược cho ORBIT, nơi AI không chỉ thiết kế kế hoạch mà còn căn chỉnh quỹ đạo (Aligning) các thói quen vào lịch sống thật của người dùng.
 
 ---
 
@@ -100,7 +100,7 @@ Habix là ứng dụng di động tập trung vào theo dõi thói quen và rout
 
 **Insight**
 
-Nhóm Habit Tracker truyền thống vẫn tập trung vào việc theo dõi chuỗi ngày (streak) và checklist, phản ánh nhu cầu cơ bản về kiểm soát tiến độ. Tuy nhiên, các ứng dụng này chưa giải quyết bài toán cốt lõi khiến người dùng bỏ cuộc: không biết đặt thói quen vào thời điểm nào trong lịch bận rộn. Khoảng trống này tạo cơ hội cho SmartHabit chuyển từ “theo dõi kết quả” sang “thiết kế thời điểm thực hiện”, tức là từ tracking sang scheduling.
+Nhóm Habit Tracker truyền thống vẫn tập trung vào việc theo dõi chuỗi ngày (streak) và checklist, phản ánh nhu cầu cơ bản về kiểm soát tiến độ. Tuy nhiên, các ứng dụng này chưa giải quyết bài toán cốt lõi khiến người dùng bỏ cuộc: không biết đặt thói quen vào thời điểm nào trong lịch bận rộn. Khoảng trống này tạo cơ hội cho ORBIT chuyển từ “theo dõi kết quả” sang “thiết kế thời điểm thực hiện”, tức là từ tracking sang scheduling.
 
 ---
 
@@ -125,7 +125,7 @@ Any.do là nền tảng tối ưu năng suất (Productivity Platform) tích h�
 
 **Insight**
 
-Các nền tảng năng suất tổng quát đang tích hợp Task + Calendar trong một hệ sinh thái thống nhất, cho thấy nhu cầu quản lý công việc toàn diện. Tuy nhiên, việc thiếu cơ chế tự động sắp xếp thói quen dựa trên hành vi lặp lại khiến chúng vẫn là công cụ quản lý tác vụ, chưa phải công cụ xây dựng thói quen dài hạn. Đây là cơ hội để SmartHabit định vị rõ ràng là một AI Habit Scheduler chuyên biệt, thay vì một task manager mở rộng.
+Các nền tảng năng suất tổng quát đang tích hợp Task + Calendar trong một hệ sinh thái thống nhất, cho thấy nhu cầu quản lý công việc toàn diện. Tuy nhiên, việc thiếu cơ chế tự động sắp xếp thói quen dựa trên hành vi lặp lại khiến chúng vẫn là công cụ quản lý tác vụ, chưa phải công cụ xây dựng thói quen dài hạn. Đây là cơ hội để ORBIT định vị rõ ràng là một AI Habit Scheduler chuyên biệt, thay vì một task manager mở rộng.
 
 ---
 
@@ -180,7 +180,7 @@ Thực trạng thị trường cho thấy:
 * **ChronoPlan** dẫn đầu về AI-driven planning nhưng thiếu tích hợp Calendar.
 * **Tiimo & các app truyền thống** không hỗ trợ việc sắp xếp dựa trên lịch trình thực tế.
 
-**Lợi thế cạnh tranh (Competitive Advantage) của SmartHabit nằm ở sự kết hợp:**
+**Lợi thế cạnh tranh (Competitive Advantage) của ORBIT nằm ở sự kết hợp:**
 
 1. **True Calendar Sync + Auto Habit Placement:** Đồng bộ lịch thật & Tự động đặt thói quen.
 2. **AI Natural-language Habit Planning:** Lập kế hoạch bằng ngôn ngữ tự nhiên với AI.
