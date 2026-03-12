@@ -1,6 +1,6 @@
-## 1. User Flow – Add Habit and Auto Habit Planning
+## 1. User Flow – Add Habit Planet & Orbit Alignment 
 
-Luồng này mô tả hành trình từ khi người dùng đăng nhập cho đến khi hệ thống AI cá nhân hóa và thiết lập thành công lịch trình thói quen mới dựa trên dữ liệu thực tế.
+Luồng này mô tả hành trình từ khi người dùng đăng nhập cho đến khi Gravity Engine của ORBIT căn chỉnh thành công quỹ đạo cho một Habit Planet mới dựa trên dữ liệu lịch trình thực tế.
 <p align="center">
   <img width="522" height="812" alt="user_flow-Add-habit drawio" src="https://github.com/user-attachments/assets/4c888170-7892-4a48-9c65-34b9233d05b0" width="500" alt="User Flow – Add Habit and Auto Habit Planning">
 </p>
@@ -8,8 +8,8 @@ Luồng này mô tả hành trình từ khi người dùng đăng nhập cho đ�
 ### **Các bước thực hiện chi tiết:**
 
 * **Tiếp cận:**
-  * **Bắt đầu & Đăng nhập:** Người dùng khởi động ứng dụng và thực hiện đăng nhập vào tài khoản cá nhân.
-  * **Thư viện thói quen:** Sau khi vào hệ thống, người dùng truy cập vào "Thư viện thói quen" để tìm kiếm các hoạt động phù hợp.
+  * **Bắt đầu & Đăng nhập:** Người dùng khởi động ứng dụng ORBIT và đăng nhập vào tài khoản cá nhân.
+  * **Thư viện thói quen:** Sau khi vào hệ thống, người dùng truy cập Thư viện Habit Planets để khám phá các thói quen có sẵn.
   * **Lựa chọn thói quen:** Người dùng chọn một thói quen cụ thể và xem chi tiết trước khi quyết định thêm nó vào danh sách cá nhân.
 
 
@@ -30,7 +30,7 @@ Luồng này mô tả hành trình từ khi người dùng đăng nhập cho đ�
 
 ---
 
-## 2. User Flow – Habit Sharing
+## 2. User Flow – Orbit Sharing
 
 Mô tả cách người dùng đóng góp nội dung, biến thói quen cá nhân thành các mẫu để cộng đồng cùng áp dụng.
 
@@ -46,9 +46,9 @@ Mô tả cách người dùng đóng góp nội dung, biến thói quen cá nhâ
 
 ---
 
-## 3. User Flow – Smart Reminder
+## 3. User Flow – Signal Reminder
 
-Luồng tương tác hàng ngày giúp người dùng duy trì kỷ luật và ghi nhận kết quả thực hiện.
+Luồng tương tác hàng ngày giúp người dùng duy trì thói quen và giữ các Habit Planets trong quỹ đạo.
 
 <p align="center">
   <img width="353" height="593" alt="user_flow-Reminder drawio" src="https://github.com/user-attachments/assets/81aa03b3-a1e7-412f-b207-c12383cef974" width="500" alt="User Flow – Smart Reminder">
